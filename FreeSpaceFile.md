@@ -102,9 +102,6 @@ file is expanded, and the offset of the new space is returned.
 
 ### `off_t getHeaderEnd()`
 
-**Arguments:**
-
-None.
 
 **Return Value:**
 

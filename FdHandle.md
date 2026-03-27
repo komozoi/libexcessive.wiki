@@ -264,54 +264,20 @@ for maintaining alignment when appending data.
 
 ### `void flush() const`
 
-**Arguments:**
-
-None.
-
-**Return Value:**
-
-None.
-
-**Description:**
-
 Executes all queued write operations and ensures that they have been submitted to the operating system, then
 syncs the file to disk.  After that, all previous writes and queued writes are durable.
 
 ### `void close()`
-
-**Arguments:**
-
-None.
-
-**Return Value:**
-
-None.
-
-**Description:**
 
 Manually closes the underlying file descriptor and invalidates the `FdHandle`. This should be used when an immediate
 close is required, rather than waiting for all references to be destroyed.
 
 ### `void markToClose() const`
 
-**Arguments:**
-
-None.
-
-**Return Value:**
-
-None.
-
-**Description:**
-
 Marks the handle such that the file descriptor will be closed as soon as the last `FdHandle` reference is destroyed.
 This can be used to signal that no further operations should be initiated.
 
 ### `bool shouldClose() const`
-
-**Arguments:**
-
-None.
 
 **Return Value:**
 
@@ -323,9 +289,6 @@ Checks if the handle has been marked to be closed.
 
 ### `bool isNew() const`
 
-**Arguments:**
-
-None.
 
 **Return Value:**
 
@@ -382,9 +345,6 @@ Creates a memory-mapped view of a portion of the file. The resulting `MmapHandle
 
 ### `int numReferences() const`
 
-**Arguments:**
-
-None.
 
 **Return Value:**
 
@@ -448,9 +408,6 @@ Reads data from the transaction's current offset.
 
 ### `template<class T> T read() const`
 
-**Arguments:**
-
-None.
 
 **Return Value:**
 
@@ -491,9 +448,6 @@ Seeks to the end of the file with the specified alignment padding.
 
 ### `bool isFile() const`
 
-**Arguments:**
-
-None.
 
 **Return Value:**
 
@@ -505,9 +459,6 @@ Queries the filesystem to determine if the descriptor refers to a standard file.
 
 ### `bool isStream() const`
 
-**Arguments:**
-
-None.
 
 **Return Value:**
 

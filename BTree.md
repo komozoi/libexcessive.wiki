@@ -77,10 +77,6 @@ using the `initialize()` method; see below for more details.
 
 ### `void initialize()`
 
-**Arguments:**
-
-None.
-
 **Return Value:**
 
 None.
@@ -171,10 +167,6 @@ cases.  Use this method with caution.
 
 ### `off_t getHeaderEndOffset() const`
 
-**Arguments:**
-
-None.
-
 **Return Value:**
 
 Returns the file offset immediately following the BTree's root header.
@@ -185,10 +177,6 @@ Useful for storing metadata immediately after the BTree root structure in a file
 complex on-disk data structures, which may include multiple trees or other complex on-disk structures.
 
 ### `uint64_t getRootOffset() const`
-
-**Arguments:**
-
-None.
 
 **Return Value:**
 
