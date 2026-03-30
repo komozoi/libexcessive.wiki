@@ -27,6 +27,6 @@ on-disk data structures, and efficient memory management utilities.
 - [**Bigint**](Bigint) - Fixed-width large integer arithmetic.
 - [**LinkedList**](LinkedList) - Doubly linked list implementation.
 - [**Logger**](Logger) - Thread-safe logging system.
-- [**SlabPointer**](SlabPointer) - Smart pointer for slab-allocated objects.
-- [**StrUtil**](StrUtil) - Performance-oriented string utilities.
+- [**sp<T>**](pointer) - Smart pointer
+- [**strutil**](strutil) - Performance-oriented string utilities.
 
