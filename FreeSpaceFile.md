@@ -1,3 +1,10 @@
+---
+title: "FreeSpaceFile: Managed File Space Allocation"
+description: "A best-fit allocator for on-disk file regions, providing dynamic allocation and deallocation within a single file."
+keywords: "freespacefile, allocation, on-disk, storage, fragmentation, database"
+category: "Filesystem"
+---
+
 # FreeSpaceFile: Managed File Space Allocation
 
 `FreeSpaceFile` provides a robust foundation for building custom file formats by managing free and occupied regions

@@ -1,3 +1,10 @@
+---
+title: "MmapHandle: Memory-Mapped File Access"
+description: "A professional wrapper for mmap(2), providing safe and efficient access to memory-mapped file regions."
+keywords: "mmap, memory-mapped i/o, performance, linux, c++"
+category: "Filesystem"
+---
+
 # MmapHandle: Memory-Mapped I/O
 
 `MmapHandle` provides efficient interaction with files by mapping them directly into the process's memory space. This

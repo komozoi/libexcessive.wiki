@@ -1,3 +1,10 @@
+---
+title: "Bigint: Fixed-Width Large Integers"
+description: "High-performance, non-allocating fixed-width large integer arithmetic for 128, 256, 512 bits and beyond."
+keywords: "bigint, uint256_t, fixed-width, cryptography, performance, c++"
+category: "Data Types"
+---
+
 # Bigint: Fixed-Width Large Integers
 
 LibExcessive provides a suite of fixed-width large integer types (e.g., 128, 256, 512 bits) optimized for

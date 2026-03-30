@@ -1,4 +1,11 @@
 
+---
+title: "LinkedList: Efficient Doubly Linked List"
+description: "A professional doubly linked list implementation with simple, clean APIs and no external dependencies."
+keywords: "linkedlist, data structure, performance, c++"
+category: "Data Structures"
+---
+
 # LinkedList: Doubly Linked List
 
 `LinkedList` is a standard template-based implementation of a doubly-linked list. It provides efficient insertion and

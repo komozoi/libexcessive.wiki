@@ -1,3 +1,10 @@
+---
+title: "LibExcessive Wiki Home"
+description: "High-performance C++ library for data-heavy applications, featuring RAII file I/O, on-disk B-Trees, and fixed-width bigints."
+keywords: "cpp, library, performance, btree, bigint, file i/o, mmap"
+category: "General"
+---
+
 # LibExcessive Wiki
 
 LibExcessive is a high-performance C++ library designed for data-heavy applications. It provides RAII-based file I/O,
@@ -13,13 +20,13 @@ on-disk data structures, and efficient memory management utilities.
 
 ## Documentation Index
 
-- [**FdHandle**](FdHandle.md) - Smart file descriptor management and I/O.
-- [**MmapHandle**](MmapHandle.md) - High-performance memory-mapped I/O.
-- [**BTree**](BTree.md) - Persistent on-disk sorted data structures.
-- [**FreeSpaceFile**](FreeSpaceFile.md) - Managed file space allocation and reuse.
-- [**Bigint**](Bigint.md) - Fixed-width large integer arithmetic.
-- [**LinkedList**](LinkedList.md) - Doubly linked list implementation.
+- [**FdHandle**](FdHandle) - Smart file descriptor management and I/O.
+- [**MmapHandle**](MmapHandle) - High-performance memory-mapped I/O.
+- [**BTree**](BTree) - Persistent on-disk sorted data structures.
+- [**FreeSpaceFile**](FreeSpaceFile) - Managed file space allocation and reuse.
+- [**Bigint**](Bigint) - Fixed-width large integer arithmetic.
+- [**LinkedList**](LinkedList) - Doubly linked list implementation.
+- [**Logger**](Logger) - Thread-safe logging system.
+- [**SlabPointer**](SlabPointer) - Smart pointer for slab-allocated objects.
+- [**StrUtil**](StrUtil) - Performance-oriented string utilities.
 
-## Related Resources
-
-- [Project README](../../README.md)

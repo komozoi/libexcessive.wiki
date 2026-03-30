@@ -1,3 +1,10 @@
+---
+title: "FdHandle: Smart File Descriptor Management"
+description: "Thread-safe, reference-counted file descriptor wrapper with RAII semantics and queued write optimization."
+keywords: "fdhandle, file i/o, raii, thread-safe, linux, performance"
+category: "Filesystem"
+---
+
 # FdHandle: Smart File Descriptor Management
 
 `FdHandle` provides a thread-safe, reference-counted wrapper around a standard file descriptor, with RAII semantics.

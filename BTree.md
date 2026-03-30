@@ -1,3 +1,10 @@
+---
+title: "BTree: Persistent On-Disk Storage"
+description: "High-performance, persistent B-Tree implementation for on-disk sorted data storage and retrieval."
+keywords: "btree, on-disk, storage, database, performance, indexing"
+category: "Data Structures"
+---
+
 # BTree: Persistent On-Disk Sorted Storage
 
 This class is useful for building on-disk mappings or sorted search structures.
