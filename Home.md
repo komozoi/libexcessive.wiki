@@ -20,12 +20,34 @@ on-disk data structures, and efficient memory management utilities.
 
 ## Documentation Index
 
+### File IO
+
 - [**FdHandle**](FdHandle) - Smart file descriptor management and I/O.
 - [**MmapHandle**](MmapHandle) - High-performance memory-mapped I/O.
+
+### On-Disk Data Structures
+
 - [**BTree**](BTree) - Persistent on-disk sorted data structures.
 - [**FreeSpaceFile**](FreeSpaceFile) - Managed file space allocation and reuse.
-- [**Bigint**](Bigint) - Fixed-width large integer arithmetic.
+
+### In-Memory Containers
+
+- [**Container**](Container) - Base interface for all collection classes.
+- [**Map**](Map) - Key-value pair collection interface.
+- [**Set**](Set) - Unique element collection interface.
+- [**HashMap**](HashMap) - High-performance hash map using open addressing.
+- [**HashSet**](HashSet) - Fast unique storage based on hashing.
+- [**ArraySet**](ArraySet) - Simple array-based unique collection.
 - [**LinkedList**](LinkedList) - Doubly linked list implementation.
+- [**ArrayList**](ArrayList) - Fast dynamic array with random access.
+<!-- - [**TreeMap**](TreeMap) - B-Tree based map for sorted or persistent storage.
+- [**Queue**](Queue) - Standard first-in-first-out (FIFO) collection.
+- [**PriorityQueue**](PriorityQueue) - Fixed-capacity priority queue.
+- [**ShortQueue**](ShortQueue) - Fast priority queue for small datasets. -->
+
+### Other
+
+- [**Bigint**](Bigint) - Fixed-width large integer arithmetic.
 - [**Logger**](Logger) - Thread-safe logging system.
 - [**sp<T>**](pointer) - Smart pointer
 - [**strutil**](strutil) - Performance-oriented string utilities.

@@ -7,7 +7,7 @@ category: "Data Types"
 
 # Bigint: Fixed-Width Large Integers
 
-LibExcessive provides a suite of fixed-width large integer types (e.g., 128, 256, 512 bits) optimized for
+LibExcessive provides a suite of fixed-width large integer types optimized for
 high-performance applications that require exact bit-widths without the overhead of dynamic heap allocations. These
 types behave similarly to built-in C++ integer types but support much larger ranges.
 
@@ -16,7 +16,7 @@ types behave similarly to built-in C++ integer types but support much larger ran
 `UnsignedFixedWidthBigInt` is designed to be a drop-in replacement for standard integers in performance-critical code:
 
 - **Zero-Allocation Arithmetic**: All operations occur inline using stack-allocated memory. No heap allocations are
-  performed during arithmetic, bitwise, or comparison operations.
+  performed during mathematical operations, providing better performance.
 - **Fixed-Width Performance**: The memory layout is predictable and contiguous, consisting of an array of `uint64_t`
   "chunks."
 - **Comprehensive Operator Overloading**: Supports all standard C++ arithmetic (`+`, `-`, `*`, `/`, `%`), bitwise (`&`,
@@ -25,6 +25,8 @@ types behave similarly to built-in C++ integer types but support much larger ran
   operations (even though the type is technically unsigned).
 - **Floating-Point Integration**: Supports direct multiplication with `double` and conversion to/from `double` with high
   precision.
+- **Keeps Overflows**: This is useful for applications like emulators and cryptography where overflows are part of
+  accurate calculations.
 
 ## Usage Example
 
@@ -84,7 +86,10 @@ The template parameter `N` defines the number of 64-bit chunks (e.g., `N=4` for 
 - `operator*(const UnsignedFixedWidthBigInt<N>& other) const`
 - `operator/(const UnsignedFixedWidthBigInt<N>& other) const`
 - `operator%(const UnsignedFixedWidthBigInt<N>& other) const`
-    - Perform standard modular arithmetic. Division and modulo use an optimized multi-word division algorithm.
+    - Perform standard unsigned modular arithmetic. Division and modulo use an optimized multi-word division algorithm.
+
+- `operator*(double other) const`
+    - Performs a high-precision, high-efficiency multiplication with a `double`. 
 
 ### Bitwise Operators
 
@@ -92,8 +97,8 @@ The template parameter `N` defines the number of 64-bit chunks (e.g., `N=4` for 
 - `operator|(const UnsignedFixedWidthBigInt<N>& other) const`
 - `operator^(const UnsignedFixedWidthBigInt<N>& other) const`
 - `operator~() const`
-- `operator<<(int n) const` / `operator>>(int n) const`
-    - Standard bitwise operations. Shift operations handle shifts larger than 64 bits across multiple chunks.
+- `operator<<(int n) const`
+- `operator>>(int n) const`
 
 ### Math Functions
 
@@ -139,8 +144,6 @@ architectures like x86_64. This layout allows for efficient indexing and interac
 - **Multiplication**: Uses a multi-word multiplication algorithm (similar to the grade-school method but in
   base-$2^{64}$). For small `N`, this is highly efficient.
 - **Division**: Employs a robust multi-word division algorithm to handle large divisors.
-- **Performance Optimization**: Many operations are implemented as "fast" internal functions (e.g.,
-  `_internalBigintFastAdd`) that operate directly on pointers, which the compiler can often inline or vectorize.
 
 ### Floating-Point Interop
 

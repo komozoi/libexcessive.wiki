@@ -81,17 +81,21 @@ void listExample() {
 
 - `int size() const`
     - Returns the number of elements currently in the list.
-- `T &get(int i) const`
+- `T& get(int i) const`
     - Returns a reference to the element at index `i`. O(N) complexity.
+- `T& getElement(int i)`
+    - Part of the `Container` interface; returns the element at index `i`. O(N) complexity.
+- `int find(const T& item)`
+    - Returns the index of the first occurrence of `item`, or -1 if not found.
 - `void resetCursor()`
     - Resets the internal cursor to the beginning of the list.
 - `void cursorToLast()`
     - Moves the internal cursor to the last element.
 - `bool isCursorValid()`
     - Returns `true` if the cursor currently points to a valid node.
-- `T &next()`
+- `T& next()`
     - Returns the element at the current cursor position and advances the cursor to the next node.
-- `T &getCursor()`
+- `T& getCursor()`
     - Returns a reference to the element at the current cursor position.
 - `void setCursor(int i)`
     - Moves the internal cursor to the node at index `i`.

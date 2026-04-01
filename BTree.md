@@ -67,7 +67,7 @@ void btreeExample() {
 
 ## API Reference
 
-### `BTree<T, N>(FdHandle &&file, off_t rootOffset, int(*compare)(const T &, const T &))`
+### `BTree<T, N>(FdHandle &&file, off_t rootOffset, int(*compare)(const T&, const T&))`
 
 **Arguments:**
 
@@ -97,7 +97,7 @@ This method usually does not need to be called manually, unless the file is bein
 previous data in the structure will be lost.  The BTree class automatically calls this method during construction if
 the file is new, using the `FdHandle::isNew()` method.
 
-### `bool insert(const T &val)`
+### `bool insert(const T& val)`
 
 **Arguments:**
 
@@ -112,7 +112,7 @@ to the comparison function) already exists in the tree.
 
 Inserts a new element into the BTree.
 
-### `bool overwrite(const T &val)`
+### `bool overwrite(const T& val)`
 
 **Arguments:**
 
@@ -126,7 +126,7 @@ Returns `true` if the element was inserted or updated.
 
 Inserts `val` into the tree. If an element with an equivalent key already exists, it is overwritten with the new data.
 
-### `bool find(T &val)`
+### `bool find(T& val)`
 
 **Arguments:**
 
@@ -141,7 +141,7 @@ the tree. Returns `false` otherwise.
 
 Performs a search for an element equivalent to `val`.
 
-### `bool findNext(T &val)`
+### `bool findNext(T& val)`
 
 **Arguments:**
 
@@ -156,7 +156,7 @@ element. Returns `false` if no such element exists (i.e., `val` is greater than 
 
 Finds the first element in the tree whose key is not less than the key in `val`. This is useful for range scans.
 
-### `bool remove(T &val)`
+### `bool remove(T& val)`
 
 **Arguments:**
 
